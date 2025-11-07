@@ -1,0 +1,12 @@
+[project]
+name = "pca-tsne-visualization"
+version = "0.1.0"
+description = "3D visualization of sentence embeddings using PCA (from scratch) and t-SNE algorithms"
+requires-python = ">=3.8"
+dependencies = [
+    "sentence-transformers",
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "scikit-learn",
+]
